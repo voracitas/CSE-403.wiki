@@ -1,1 +1,3 @@
-Welcome to the CSE-403 wiki!
+Welcome to the InterConnect wiki!
+
+
