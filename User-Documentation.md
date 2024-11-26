@@ -64,6 +64,9 @@ InterConnect is an application that runs on Android and iOS aiming at helping pe
 
 ## How to Use
 
+1. Open the application, and press the login or sign-in button.
+2. Once logged in you will be redirected to the communities page. 
+3.
    
 ---
 
