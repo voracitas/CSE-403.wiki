@@ -1,5 +1,3 @@
-# CSE 403 Project - InterConnect
-
 Welcome to the developer documentation for **InterConnect**. This document provides instructions for setting up, building, testing, and maintaining the project.
 
 ---
