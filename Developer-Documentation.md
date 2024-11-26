@@ -29,24 +29,41 @@ Clone the repository using the following command:
 ## Layout of the Directory Structure
 
 - `__test__`
-
  > This directory contains unit tests.
 
- - `app/`: All source code regarding the app
-   - `(home)/`: The home screen of the app (directed to the communities page)
-     - `(tabs)/`: The tabs of each parts of the app (profile, matching, chat, community)
-     - `channel/`: The chat channels
- - `assets/`: Images and fonts
- - `components/`: Small subsets of code that can be used throughout the app
-   - `login/`: Setup for login and authentification
-   - `navigation/`: TabbarIcon
-   - `profile/`: UI and function for the profile page
- - `constants/`: Style constants like color, size, and spacing
- - `documentation/`: User and developer documentation
- - `lib/`: Supabase library
- - `hooks/`: Color themes
- - `providers/`: Fetching the current user data from Supabase and Stream
+ - `app/`
+ > All source code regarding the app
+ > - `(home)/`: 
+ >   The home screen of the app (directed to the communities page)
+ > - `(tabs)/`: 
+ >   The tabs of each parts of the app (profile, matching, chat, community)
+ > - `channel/`:
+ >    The chat channels
 
+ - `assets/`
+ > Images and font
+
+ - `components/`: 
+  > Small subsets of code that can be used throughout the app.
+  > 
+  > - `login/`: 
+  >    Setup for login and authentication.
+  > - `navigation/`: 
+  >   Contains components such as `TabbarIcon`.
+  > - `profile/`: 
+  >   UI and functions for the profile page.
+ 
+- `constants/`
+ > Style constants like color, size, and spacing
+
+ - `lib/`
+ > Supabase library
+
+ - `hooks/`
+ > Color themes
+
+ - `providers/`
+ > Fetching the current user data from the backend (Supabase and Stream)
 
 ---
 
@@ -55,16 +72,16 @@ Clone the repository using the following command:
 1. In the terminal, type in the following commands:
 
    ```bash
-   npm install
-   npm start
+   npm run build
    ```
 
 ---
 
 ## How to Test the Software
-1. Test will run when pushing/merging to main
 
-2. Or run the following command:
+1. Tests will run automatically when pushing/merging to main
+
+2. You can also run the following command to test:
 
    ```bash
    npm test
@@ -76,13 +93,15 @@ Clone the repository using the following command:
 
 1. Create a test file in the `__test__` folder and give it a descriptive name for the test suite.
 
-   - Follow the format of `function`_`description`.test.js
+   - Follow the format of **function_description.test.js**
 
-   - e.g. interests_getUserInterests.test.js
+   - e.g., interests_getUserInterests.test.js
 
 2. Import the component, mock necessary dependencies, and write test cases using Jest.
 
-3. Add detailed comment for what each test do.
+3. Create the test using describe() with the description of a specific feature to test
+
+4. Each unit test should be created using test() with a descriptive comment about what the test does.
 
 ---
 
@@ -94,60 +113,11 @@ At this stage, the project does not include building a release for publishing to
 
 ### How to Build Locally
 
-1. **Ensure Prerequisites**:
-   - Install [Node.js](https://nodejs.org/) (LTS version recommended).
-
-   - Confirm that `npm` (Node Package Manager) is available by running:
-     ```bash
-     npm --version
-     ```
-
-   - Clone the project repository:
-     ```bash
-     git clone <repository_url>
-     cd <project_directory>
-     ```
-
-2. **Install Dependencies**:
-   - Run the following command to install all required dependencies:
-     ```bash
-     npm install
-     ```
-
-3. **Start the Application**:
-   - Use this command to start the application:
-     ```bash
-     npm start
-     ```
-
-   - This will launch the app and make it available locally (e.g., at `http://localhost:3000`).
-
-4. **Build for Distribution**:
-   - To create a production-ready build of the app, run:
-     ```bash
-     npm run build
-     ```
-
-   - The build artifacts will be placed in the `build` directory, ready for deployment.
-
-   - You will need a expo account for to log into ESA.
-
-   - After the build completes, you’ll get a link to download the built app.
-
-      - For Android: A .apk or .aab file (depending on your build configuration).
-
-      - For iOS: A .ipa file.
-
----
-
-## Common Errors
-
-### EMFILE: too many open files
-
-```
-Error: EMFILE: too many open files, watch
-    at FSEvent.FSWatcher._handle.onchange (node:internal/fs/watchers:207:21)
-```
-
-1. Delete the folder `node_modules`
-2. Run `npm install`
+1. Since this is an expo application, we will use EAS (Expo Application Service) to build the app. Run the following command:
+    
+   ```bash
+    eas build
+    ```
+   - You will need an expo account to log into ESA.
+   - The build artifacts will be located in the cloud in your EAS account
+   - For future reference, you can upload your application to app stores using the automated submission service in EAS.
