@@ -116,8 +116,8 @@ At this stage, the project does not include building a release for publishing to
 Since this is an expo application, we will use EAS (Expo Application Service) to build the app. Run the following command:
     
    ```bash
-    eas build
-    ```
+   eas build
+   ```
  - You will need an expo account to log into ESA.
  - The build artifacts will be located in the cloud in your EAS account
  - For future reference, you can upload your application to app stores using the automated submission service in EAS.
