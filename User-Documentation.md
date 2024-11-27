@@ -67,19 +67,28 @@ InterConnect is an application that runs on Android and iOS aiming at helping pe
  1. Open the application, and enter your email and password.
 
  2. If you already have an account, you can click the login button directly. 
+    
     If you do not have an account, click the signup button and enter your profile information. You will be automatically logged in after creating a new account.
 
  3. Once logged in you will be redirected to the communities page, but you can navigate to any of the following tabs:
 
-    - Community: Each community is matched to one of your interests and each community page contains a group chat that shares information regarding the interest.
+    **Community**: 
 
-    - Matching:
+     - You can see all the communities you are in here. Each community is matched to one of your interests and each community page provides a chat room for everyone to share information regarding the interest.
 
-    - Chats: 
+    **Matching**: 
 
-    - Profile:
+    - You can match yourself with a mentor in a chosen community here. Once matched, a one-on-one chat will be automatically created for you and the mentor. 
+
+    **Chat**
+
+    - You can see all chat history and find your friends to chat with (matched mentor or mentees) here.
+
+    **Profile**:
+
+    - You can see your name, bio, profile picture, and interests here. You can also modify your profile information
  
- 5. 
+ 5. Press the logout button on the profile's tab to log out.
    
 ---
 
