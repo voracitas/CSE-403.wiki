@@ -64,9 +64,22 @@ InterConnect is an application that runs on Android and iOS aiming at helping pe
 
 ## How to Use
 
-1. Open the application, and press the login or sign-in button.
-2. Once logged in you will be redirected to the communities page. 
-3.
+ 1. Open the application, and enter your email and password.
+
+ 2. If you already have an account, you can click the login button directly. 
+    If you do not have an account, click the signup button and enter your profile information. You will be automatically logged in after creating a new account.
+
+ 3. Once logged in you will be redirected to the communities page, but you can navigate to any of the following tabs:
+
+    - Community: Each community is matched to one of your interests and each community page contains a group chat that shares information regarding the interest.
+
+    - Matching:
+
+    - Chats: 
+
+    - Profile:
+ 
+ 5. 
    
 ---
 
