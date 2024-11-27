@@ -76,6 +76,18 @@ InterConnect is an application that runs on Android and iOS aiming at helping pe
 
      - You can see all the communities you are in here. Each community is matched to one of your interests and each community page provides a chat room for everyone to share information regarding the interest.
 
+     - Community guidelines: 
+
+       i. Be respectful and inclusive. Harassment, hate speech, and discrimination of any kind will not be tolerated. In addition, avoid posting explicit, violent, or inappropriate content.
+
+       ii. Try keeping discussions relevant to the community's interest. Be punctual, polite, and committed to learning and contributing.
+
+       iii. No spamming or advertisement.
+
+       iv. Be supportive. Constructive feedback is welcome, but avoid criticism that is not helpful or kind.
+       
+       v. Protect your own and other people's privacy. Do not share anyone’s personal information without their consent.
+
     **Matching**: 
 
     - You can match yourself with a mentor in a chosen community here. Once matched, a one-on-one chat will be automatically created for you and the mentor. 
