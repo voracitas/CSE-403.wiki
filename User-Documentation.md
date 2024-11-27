@@ -109,7 +109,7 @@ InterConnect is an application that runs on Android and iOS aiming at helping pe
 
     **Profile**:
 
-    - You can see your name, bio, profile picture, and interests here. You can also modify your profile information
+    - You can see your name, bio, profile picture, and interests here. You can also modify your profile information.
  
  5. Press the logout button on the profile's tab to log out.
    
@@ -121,13 +121,13 @@ To report a bug, please submit a new GitHub issue with the “bugs” label. Ple
 
 - A detailed description of the input and output associated with the bug (for reproducing the bug). 
 
-- The expected/correct output
+- The expected/correct output.
 
-- Bug behavior
+- Bug behavior.
 
-- Possible solution and what has already been done to try to fix the bug
+- Possible solution and what has already been done to try to fix the bug.
 
-- Optional: Screenshot(s)
+- Optional: Screenshot(s).
 
 ## Known bugs
 
