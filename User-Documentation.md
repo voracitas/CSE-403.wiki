@@ -1,6 +1,17 @@
 Welcome to the user documentation for InterConnect. This document provides instructions on how to install, run and use the app.
 
 ---
+
+## Table of Contents
+- [Description](#description)
+- [How to Install](#how-to-install)
+- [How to Run](#how-to-run)
+- [How to Use](#how-to-use)
+- [How to Report Bugs](#how-to-report-bugs)
+- [Known bugs](#known-bugs)
+
+---
+
 ## Description
 
 InterConnect is an application that runs on Android and iOS aiming at helping people who want to get into a new hobby or skill by connecting them with a volunteer mentor who is already knowledgeable about the given topic. It provides an easy-to-use platform for:
